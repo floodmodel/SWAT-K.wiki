@@ -1,24 +1,12 @@
-### 설치조건
-- 일반 OS Windows 10, 11
-
-### 사전설치
-- MS 닷넷 9.0이 미설치된 경우 미리 설치. 아래 참고
-- https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
-
-### v20251027
-- cmd.exe 에서 call 사용법 (두가지 sample에 대하여)
-  - \>swatk2025_rch.exe E:\swat\output_daily.rch 1980 78
-  - \>swatk2025_rch.exe E:\swat\output_v20251015.rch 2013 12
-
-- Q. "2019년 11번 reach에서 첨두홍수량 수치가 OOO가 나와야 한다."
+### Version History
+#### v20251027
+- 검증조건 "2019년 11번 reach에서 첨두홍수량 수치가 OOO가 나와야 한다."
 - 2025.10.27 KICT 미팅에서. 이정은 박사님 : "정상적으로 나옴"
 
-### v20251031
+#### v20251031
 - KICT sample(2건, 2025.5월, 2025.10월)에 대하여 run하여 나온 결과물은 v20251027과 일치함
-- cmd.exe 에서 call 사용법
-  - \>swatk2025_rch.exe E:\swat\output_daily.rch E:\swat\file.cio
 
-### v20251104
+#### v20251104
 - KICT 추가 요청 반영 (reach 합친 CSV 2종 추가)
 - K 지정 및 K 활용한 max 산출
 - cmd.exe 에서 call 사용법 예시. 맨우측에 K 지정(K=2인 경우)
@@ -26,19 +14,26 @@
 
 -------------------------------------------------------------------------------
   
-### v2026.09.03.13
+#### v2026.09.03.13
 - 500개까지 소유역 처리 가능 (2025년 버전의 한계는 100개) 
 - 속도 : 2025년 버전 대비 대략 30배(78건 소유역 data의 경우)     
 - 검증 : (78건 소유역 data의 경우) 결과 file은 v20251104의 수행과 완전 일치    
     
-### v2026.09.04.24    
+#### v2026.09.04.24    
 - 사용자 식 지정 기능. (3번째 switch가 이제 K 아니고 사용자 식. 단 사칙연산 수준만 가능)
+
+#### v2026.09.04.26
+- 사용자 식이 적용되는 ..Max_step3.csv 에서 소수점 2자리 출력
+
+#### 향후 버전 반영 예정
+- TEST에 따른 안정화
+
+-------------------------------------------------------------------------------
+
+### 사용법(v2026.09.04.24)
+- 사전 조건 : 일반 OS Windows 10, 11에 MS 닷넷 9.0 구비 (필요시 아래 참고 설치)
+- https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
 - cmd.exe 에서 call 사용법 예시  
   - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "0.5 * v0 + 0.5 * v2 + (2 * v1 - v0 - v2) /2"
   - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "(1 * v0 + 2 * v1 + 1 * v2) /4"
-
-### v2026.09.04.26
-- 사용자 식이 적용되는 ..Max_step3.csv 에서 소수점 2자리 출력
     
-### 향후 버전 반영 예정
-- TEST에 따른 안정화
