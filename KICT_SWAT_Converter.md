@@ -34,6 +34,7 @@
 - OS 조건 : Windows 10 or 11
 - 사전 설치 : MS 닷넷 9.0 구비 (필요시 아래 참고 설치)
   - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
+- program download : https://share.hermesys.co.kr/tmp/swat/program/
 - cmd.exe 에서 call 사용법 예시  
   - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "0.5 * v0 + 0.5 * v2 + (2 * v1 - v0 - v2) /2"
   - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "(1 * v0 + 2 * v1 + 1 * v2) /4"
