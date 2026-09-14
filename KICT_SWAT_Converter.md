@@ -25,12 +25,15 @@
 #### v2026.09.04.26
 - 사용자 식이 적용되는 ..Max_step3.csv 에서 소수점 2자리 출력
 
+#### v2026.09.14.31
+- 출력 folder에 timestamp 적용하여 input file과 구분
+
 #### 향후 버전 반영 예정
 - TEST에 따른 안정화
 
 -------------------------------------------------------------------------------
 
-### 사용법(v2026.09.04.24)
+### 사용법(v2026.09.14.31)
 - OS 조건 : Windows 10 or 11
 - 사전 설치 : MS 닷넷 9.0 구비 (필요시 아래 참고 설치)
   - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
