@@ -1,7 +1,7 @@
 ### 사전 사용 조건
 - QGIS v4.2.2에서 개발/테스트됨
 - plugin 은 v 26.9.14?를 사용
-- KICT_SWAT_Converter version 2026.09.04.26을 사용
+- KICT_SWAT_Converter version 2026.09.14.31을 사용
 
 ### 사용방법
 - plugin이 부착되면 Icon 2개를 사용하여 기능 사용
