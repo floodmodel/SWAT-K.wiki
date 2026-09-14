@@ -22,4 +22,4 @@
 - 조회 대상 소유역 Layer와 소유역 번호 구분 필드를 지정
 - 조회 대상 소유역과(combobox or mouseclick) 대상 연도를 지정
 <img width="882" height="982" alt="2029-9" src="https://github.com/user-attachments/assets/f67e40e0-5c36-4fb6-8a30-43f33f1299b8" />
-<img width="1546" height="894" alt="map-interaction" src="https://github.com/user-attachments/assets/c31926a8-632e-4d48-a3f0-df506956cd2b" />
+<img width="1136" height="693" alt="map-interaction2" src="https://github.com/user-attachments/assets/51555408-1719-4463-a37b-7ee6a830ee35" />
