@@ -1,6 +1,7 @@
 ### 사전 사용 조건
 - QGIS v4.2.2에서 개발/테스트됨
-- plugin 은 v 26.9.14?를 사용
+- plugin은 QGIS-plugin-swat_k_v202060915_1050.zip 이후 버전 사용 (QGIS official repository 적용중)
+
 - KICT_SWAT_Converter version 2026.09.14.31을 사용
 
 ### 사용방법
