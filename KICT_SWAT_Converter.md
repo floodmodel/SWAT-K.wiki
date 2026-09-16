@@ -5,7 +5,7 @@
 
 ### 사용법(v2026.09.14.31)
 - OS 조건 : Windows 10 or 11
-- 사전 설치 : MS 닷넷 9.0 구비 (필요시 아래 참고 설치)
+- 사전 설치 : MS .NET 9 (닷넷 9) 구비 (필요시 아래 참고 설치)
   - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
 - program download : https://share.hermesys.co.kr/tmp/swat/program/
 - cmd.exe 에서 call 사용법 예시  
