@@ -9,9 +9,12 @@
   - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
 - program download : https://share.hermesys.co.kr/tmp/swat/program/
 - cmd.exe 에서 call 사용법 예시  
-  - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "0.5 * v0 + 0.5 * v2 + (2 * v1 - v0 - v2) /2"
-  - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "(1 * v0 + 2 * v1 + 1 * v2) /4"
-    
+```console
+>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "0.5 * v0 + 0.5 * v2 + (2 * v1 - v0 - v2) /2"
+```
+```console
+>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "(1 * v0 + 2 * v1 + 1 * v2) /4"
+```    
 
 ### Version History
 #### v20251027
