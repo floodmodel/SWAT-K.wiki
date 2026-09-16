@@ -3,6 +3,16 @@
 - SWAT-K의 output data (RCH) 를 재구성하여 활용도를 개선(reach 단위 구분, 집계 등)
 - 첨부유량 산출시 KICT 계산식 적용
 
+### 사용법(v2026.09.14.31)
+- OS 조건 : Windows 10 or 11
+- 사전 설치 : MS 닷넷 9.0 구비 (필요시 아래 참고 설치)
+  - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
+- program download : https://share.hermesys.co.kr/tmp/swat/program/
+- cmd.exe 에서 call 사용법 예시  
+  - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "0.5 * v0 + 0.5 * v2 + (2 * v1 - v0 - v2) /2"
+  - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "(1 * v0 + 2 * v1 + 1 * v2) /4"
+    
+
 ### Version History
 #### v20251027
 - 검증조건 "2019년 11번 reach에서 첨두홍수량 수치가 OOO가 나와야 한다."
@@ -38,12 +48,3 @@
 
 -------------------------------------------------------------------------------
 
-### 사용법(v2026.09.14.31)
-- OS 조건 : Windows 10 or 11
-- 사전 설치 : MS 닷넷 9.0 구비 (필요시 아래 참고 설치)
-  - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
-- program download : https://share.hermesys.co.kr/tmp/swat/program/
-- cmd.exe 에서 call 사용법 예시  
-  - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "0.5 * v0 + 0.5 * v2 + (2 * v1 - v0 - v2) /2"
-  - \>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "(1 * v0 + 2 * v1 + 1 * v2) /4"
-    
