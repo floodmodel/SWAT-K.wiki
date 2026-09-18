@@ -3,18 +3,20 @@
 - SWAT-K의 output data (RCH) 를 재구성하여 활용도를 개선(reach 단위 구분, 집계 등)
 - 첨두유량 산출시 KICT 계산식 적용 (출력 폴더에 Max_step3_equation.csv 으로 식 저장)
 
-### 사용법(v2026.09.14.31)
+### 사용법(v2026.09.18.47)
 - OS 조건 : Windows 10 or 11
 - 사전 설치 : MS .NET 9 (닷넷 9) 구비 (필요시 아래 참고 설치)
   - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
 - program download : https://share.hermesys.co.kr/tmp/swat/program/
+- 사용자 식에서 제곱근은 Sqrt, 제곱은 Pow(x,2), 자연로그는 Log(x,Exp(1))로 표현됨
 - cmd.exe 에서 call 사용법 예시  
 ```console
 >KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "0.5 * v0 + 0.5 * v2 + (2 * v1 - v0 - v2) /2"
 ```
 ```console
->KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "(1 * v0 + 2 * v1 + 1 * v2) /4"
+>KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "Sqrt(v0)+Pow(v1,2)+Log(v2,Exp(1))"
 ```    
+
 
 ### Version History
 #### v20251027
@@ -48,6 +50,9 @@
 
 #### v2026.09.18.32
 - 특정 year, reach 에서 모든 유량이 0 인 경우, 오류 발생하지 않도록 조치
+
+#### v2026.09.18.47
+- 사용자 식에서 제곱근, 제곱, 로그 지원 추가
 
 #### 향후 버전 반영 예정
 - TEST에 따른 안정화
