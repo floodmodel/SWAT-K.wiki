@@ -11,7 +11,7 @@
   - <img width="557" height="755" alt="dotnet9" src="https://github.com/user-attachments/assets/4d4b84c3-0815-4675-b22c-8c02c8d9a749" />
 
 - program download : https://share.hermesys.co.kr/tmp/swat/program/
-- 사용자 식에서 제곱근은 Sqrt, 제곱은 Pow(x,2), 자연로그는 Log(x,Exp(1))로 표현됨
+- 사용자 식에서 제곱근 Sqrt, 제곱 Pow(x,2), 자연로그 Log(x,Exp(1))로 표현(대소문자 구분)
 - cmd.exe 에서 call 사용법 예시  
 ```console
 >KICT_SWAT_Converter_2026.exe E:\swat\output_daily.rch E:\swat\file.cio "0.5 * v0 + 0.5 * v2 + (2 * v1 - v0 - v2) /2"
