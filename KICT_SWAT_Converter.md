@@ -7,10 +7,9 @@
 - OS 조건 : Windows 10 or 11
 - 사전 설치 : MS .NET 9 (닷넷 9) 구비
   - https://dotnet.microsoft.com/ko-kr/download/dotnet/9.0
-  - SDK 또는 .NET 데스크톱 런타임이 아닌 소용량 .NET 런타임 만 설치해도 충분
-  - 필요시 아래 참고 설치
-  - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
-  - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.20-windows-x64-installer
+  - SDK 또는 .NET 데스크톱 런타임이 아닌 소용량 .NET 런타임 만 설치해도 충분 (아래 RED 부분 권장)
+<img width="557" height="755" alt="dotnet9" src="https://github.com/user-attachments/assets/4d4b84c3-0815-4675-b22c-8c02c8d9a749" />
+
 - program download : https://share.hermesys.co.kr/tmp/swat/program/
 - 사용자 식에서 제곱근은 Sqrt, 제곱은 Pow(x,2), 자연로그는 Log(x,Exp(1))로 표현됨
 - cmd.exe 에서 call 사용법 예시  
