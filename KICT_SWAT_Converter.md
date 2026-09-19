@@ -6,9 +6,9 @@
 ### 사용법(v2026.09.18.47)
 - OS 조건 : Windows 10 or 11
 - 사전 설치 : MS .NET 9 (닷넷 9) 구비
+  - https://dotnet.microsoft.com/ko-kr/download/dotnet/9.0
   - SDK 또는 .NET 데스크톱 런타임이 아닌 소용량 .NET 런타임 만 설치해도 충분
   - 필요시 아래 참고 설치
-  - https://dotnet.microsoft.com/ko-kr/download/dotnet/9.0
   - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.10-windows-x64-installer
   - https://dotnet.microsoft.com/ko-kr/download/dotnet/thank-you/runtime-9.0.20-windows-x64-installer
 - program download : https://share.hermesys.co.kr/tmp/swat/program/
