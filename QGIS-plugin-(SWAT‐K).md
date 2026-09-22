@@ -3,12 +3,13 @@
 - KICT_SWAT_Converter version 2026.09.18.47을 사용
 
 ### 사용방법
-- plugin 설치 (QGIS official repository 사용)
+- plugin 설치 (QGIS official repository 사용) 
 <img width="877" height="541" alt="image" src="https://github.com/user-attachments/assets/affc8996-024f-4f8a-8ac4-399262b1817b" />
 <img width="1460" height="1034" alt="swat-plugin-new-page" src="https://github.com/user-attachments/assets/188e630c-4bab-46da-b8fe-268e677fa666" />
 
+- 또는 여기서 zip download 하여 사용 https://share.hermesys.co.kr/tmp/swat/program/QGIS-plugin/
 - plugin이 부착되면 Icon 2개를 사용하여 기능 사용
-<img width="800" height="128" alt="icons" src="https://github.com/user-attachments/assets/1c6e4ded-9935-4595-bb44-1890fc028b99" />
+<img width="301" height="134" alt="image" src="https://github.com/user-attachments/assets/2b1d200b-d0a4-49e0-bd6d-cffbe03da7ac" />
 
 #### Run 기능
 <img width="662" height="352" alt="run" src="https://github.com/user-attachments/assets/b917b7e3-537a-4c41-b6d6-00620e2c2916" />
