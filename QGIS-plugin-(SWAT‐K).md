@@ -32,6 +32,11 @@
 - [지도에서 마우스로 선택] 기능을 사용하여 지도의 소유역을 Click 하여 지정 가능
 <img width="976" height="788" alt="view-map" src="https://github.com/user-attachments/assets/87e65f41-9398-4d3c-b15f-2f8e03ee6f7e" />
 
+#### Version History
+ - v0.6 (QGIS official repository)
+ - v0.7 (zip 방식 배포) 
+   - 사용자식에서 Sqrt 등 사용 가능
+
 
 #### ETC
  - Icon made by Freepik from www.flaticon.com
