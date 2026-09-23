@@ -4,8 +4,9 @@
 
 ### 사용방법
 - plugin 설치 (QGIS official repository 사용) 
-<img width="877" height="541" alt="image" src="https://github.com/user-attachments/assets/affc8996-024f-4f8a-8ac4-399262b1817b" />
-<img width="1460" height="1034" alt="swat-plugin-new-page" src="https://github.com/user-attachments/assets/188e630c-4bab-46da-b8fe-268e677fa666" />
+<img width="877" height="541" alt="image" src="https://github.com/user-attachments/assets/4eb13bfc-be3a-4fbc-aedb-cd3e5b5edb43" />
+<img width="1350" height="790" alt="image" src="https://github.com/user-attachments/assets/234c67cd-5252-4e86-bae8-f806a6f0db96" />
+
 
 - 또는 여기서 zip download 하여 사용 https://share.hermesys.co.kr/tmp/swat/program/QGIS-plugin/
 - plugin이 부착되면 Icon 2개를 사용하여 기능 사용
@@ -23,13 +24,11 @@
 - QGIS Map에 부착된 소유역 폴리곤 layer가 활용됨
 - 해당 DATA Folder 지정 
 - 조회 대상 소유역 Layer와 소유역 번호 구분 필드를 지정
+- 조회중인 data folder에 적용된 사용자 식을 확인할 수 있음
 
-<img width="882" height="1060" alt="view" src="https://github.com/user-attachments/assets/ee6d5166-8744-46d4-bccc-4559aa70a0c2" />
+<img width="882" height="1056" alt="image" src="https://github.com/user-attachments/assets/5f6243b1-ed1e-49a1-bf4a-6028df7e9063" />
 
 - 조회 대상 소유역과(combobox or mouseclick) 대상 연도를 지정
-- 조회중인 data folder에 적용된 사용자 식을 확인할 수 있음(v0.5 이후)
-<img width="882" height="317" alt="image" src="https://github.com/user-attachments/assets/a4fd13e1-7869-414c-926f-ec0905d8d5cd" />
-
 - [지도에서 마우스로 선택] 기능을 사용하여 지도의 소유역을 Click 하여 지정 가능
 <img width="976" height="788" alt="view-map" src="https://github.com/user-attachments/assets/87e65f41-9398-4d3c-b15f-2f8e03ee6f7e" />
 
